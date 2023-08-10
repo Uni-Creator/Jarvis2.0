@@ -1,0 +1,167 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ===========================
+# Virtual Environments
+# ===========================
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# ===========================
+# IDE / Editor
+# ===========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.sublime-workspace
+*.sublime-project
+
+# ===========================
+# Sensitive / Credentials
+# ===========================
+data/loginInfo/
+credentials.json
+token.json
+token.pickle
+*.pem
+*.key
+*.env
+.env
+.env.*
+secrets.py
+config_local.py
+
+# ===========================
+# Face Data & ML Models
+# ===========================
+data/faces/
+data/HaarCascade/
+
+# ===========================
+# Audio / Video Recordings
+# ===========================
+data/files/
+functions/*.wav
+functions/*.mp3
+functions/*.avi
+*.wav
+*.mp3
+*.avi
+*.mp4
+
+# ===========================
+# OS Files
+# ===========================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ===========================
+# Jupyter Notebooks
+# ===========================
+.ipynb_checkpoints
+*.ipynb
+
+# ===========================
+# Logs & Databases
+# ===========================
+*.log
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# ===========================
+# Distribution / Packaging
+# ===========================
+*.spec
+*.manifest
+
+# ===========================
+# Testing
+# ===========================
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+htmlcov/
+
+# ===========================
+# mypy / type checkers
+# ===========================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# ===========================
+# Misc
+# ===========================
+*.bak
+*.tmp
+*.temp
